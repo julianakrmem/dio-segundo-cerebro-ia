@@ -1,4 +1,4 @@
-# Segundo Cérebro com IA — Especialista em Machine Learning aplicado à Saúde
+# Cérebro Clínico: meu especialista em Machine Learning aplicado à Saúde
 
 Desafio de projeto DIO: montar um segundo cérebro com IA, um caderno de anotações que estuda comigo o tema escolhido, a partir das fontes que eu mesma selecionei, usando o NotebookLM (Gemini Notebook), do Google: https://notebook.google.com/
 
